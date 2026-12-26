@@ -12,6 +12,7 @@ A personal landing page at [meverse.in](https://meverse.in) — a showcase of my
 | [portfolios-for-all.meverse.in](https://portfolios-for-all.meverse.in) | Portfolios for All |
 | [cap-priority-list.meverse.in](https://cap-priority-list.meverse.in) | CAP Priority List |
 | [the-local-studio.meverse.in](https://the-local-studio.meverse.in) | The Local Studio |
+| [fwd-deployment-engineering.meverse.in](https://fwd-deployment-engineering.meverse.in) | Forward Deployment Engineering tutorial |
 | [linux-for-sre.meverse.in](https://linux-for-sre.meverse.in) | Linux for SRE tutorial |
 | [aws-tute.meverse.in](https://aws-tute.meverse.in) | AWS tutorial |
 | [cicd-concepts.meverse.in](https://cicd-concepts.meverse.in) | CI/CD concepts tutorial |
@@ -23,6 +24,8 @@ A personal landing page at [meverse.in](https://meverse.in) — a showcase of my
 | [k8s-tute.meverse.in](https://k8s-tute.meverse.in) | Kubernetes tutorial |
 | [agentic-ai-tute.meverse.in](https://agentic-ai-tute.meverse.in) | Agentic AI tutorial |
 | [python-101.meverse.in](https://python-101.meverse.in) | Python 101 tutorial |
+| [scalecraft.meverse.in](https://scalecraft.meverse.in) | Scalable Application Concepts tutorial |
+| [digital-arts.meverse.in](https://digital-arts.meverse.in) | Digital Arts Masterclass tutorial |
 
 ## Stack
 
